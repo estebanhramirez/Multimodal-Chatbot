@@ -1,6 +1,11 @@
 # Multimodal-Chatbot
 Repository for a Restaurant Chatbot. The GUI is implemented with Gradio. There are two Model Context Protocol (MCP) servers: one provides retrieval functionality; the other provides data management tools, with CRUD priviliges.
 
+Check this example:
+![Example](readme/Example.png) 
+
+Where the architecture of the system is the following:
+
 ![System arcihtecture](readme/Multimodal-Chatbot.png)  
 
 ## 1. Create the project directory
