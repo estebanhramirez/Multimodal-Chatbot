@@ -144,19 +144,20 @@ class App():
             """)
 
             with gr.Tabs():
-                with gr.Tab("Chat"):
-                    chatbot = gr.Chatbot(height=500)
-                    msg_input = gr.Textbox(
-                        label="Ask about restaurants",
-                        placeholder='e.g., "Find me a moody spot in DTLA" or "Tell me about Sakura Garden"',
-                    )
-
+                with gr.Tab("Multimodal Chatbot"):
+                    chatbot = gr.Chatbot(height=400)
                     with gr.Row():
-                        with gr.Column():
+                        with gr.Column(scale=4):
+                            msg_input = gr.Textbox(
+                                label="Ask about restaurants",
+                                placeholder='e.g., "Find me a moody spot in DTLA" or "Tell me about Sakura Garden"',
+                            )
+                        with gr.Column(scale=1):
                             image_input = gr.Image(
                                 label="Dish photo",
                                 type="filepath",
                                 sources=["upload", "clipboard", "webcam"],
+                                height=150
                             )
 
                     msg_input.submit(
