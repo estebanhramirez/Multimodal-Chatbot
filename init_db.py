@@ -187,18 +187,66 @@ discounts = [
         "reference": "https://esncard.org/discount/nordvpn"
     },
     {
-        "partner_name": "",
-        "category": "",
-        "discount_description": "",
-        "the_deal": "",
+        "partner_name": "Flibco INTERNATIONAL",
+        "category": "Travel and Transport",
+        "discount_description": "With your ESNcard, you can enjoy a 10 percent discount on Flibco airport shuttle services. Travel comfortably, stay connected and get to your destination stress-free.",
+        "the_deal": "ESNcard holders enjoy: 10 percent discount on Flibco airport shuttle tickets. Direct connections between airports and city centres. Routes connecting major destinations across Europe and the UK. Comfortable travel with free Wi-Fi, power outlets and extra legroom. Easy booking through the Flibco website or app.",
         "how_to": [
-            "",
-            "",
-            ""
+            "Log in with your ESNcard account to get your unique Flibco voucher code.",
+            "Visit: https://www.flibco.com/en?partnerId=ESN_International&utm_source=qrcode&utm_medium=affiliate&utm_campaign=affiliate_Int__ESN_International",
+            "Choose your route and travel date.",
+            "Enter your ESNcard discount code at checkout.",
+            "Enjoy your journey!"
         ],
-        "when_to_use": "",
-        "partner_description": "",
-        "reference": ""
+        "when_to_use": "The voucher provides 10 percent off Flibco airport shuttle tickets on all Flibco-operated routes, booked via the Flibco website or app. The discount is valid for bookings made in EUR or GBP until 31 December 2027, with a maximum of 5 bookings per student.",
+        "partner_description": "Flying home, going on exchange, or planning a weekend trip? Flibco is your go-to travel companion for fast, comfortable and convenient airport transfers across Europe and the UK. Connecting major city centres with airports such as Brussels, Barcelona, Frankfurt, Milan, Pisa, London and more, Flibco gets you from the airport to the city centre and back with direct and convenient connections.",
+        "reference": "https://esncard.org/discount/flibco-international"
+    },
+    {
+        "partner_name": "ExpressVPN",
+        "category": "Services",
+        "discount_description": "ExpressVPN -  Halloween Season - Exclusive Offers for Erasmus Students! You're doing the hardwork, let us worry about the internet. Unlock your special Erasmus discounts today and enjoy a FREE plan upgrade for a limited time!",
+        "the_deal": "Special Offers for ESNcard Holders: 24 Months + 4 Bonus Months: Basic: $2.99/month (80 percent off) / €2.49 (80 percent off) Advanced: $4.49/month (73 percent off) / €3.99 (73 percent off) Pro: $7.49/month (67 percent off) / €6.49 (67 percent off)",
+        "how_to": [
+            "Go to the ExpressVPN website: https://www.expressvpn.com/top/streaming-sports/fifa-world-cup?xvcid=2Id2WtX8pxyZWov2HUT2BQ%3AJUkrRigwn21vJWk0&shareid=&irclickid=2Id2WtX8pxyZWov2HUT2BQ%3AJUkrRigwn21vJWk0&irgwc=1&afsrc=1",
+            "Select your preferred plan",
+            "Activate your discount and enjoy a private, secure connection wherever you go"
+        ],
+        "when_to_use": "The Back to campus campaign will run from now till September 9th, 2026.",
+        "partner_description": "ExpressVPN is pleased to support Erasmus students with special discounts on all their best value plans. A VPN, or Virtual Private Network, is an instant upgrade to your time studying abroad, giving you easy, safe, and fast internet wherever you are. Stream your favorite shows from home, browse with real privacy, and get reliable connectivity on all your devices from anywhere. Plus, stay protected against hackers, trackers, and online surveillance. Our suite features ad blocking, anti-malware, private email, and you can even get free eSIM data on selected plans!",
+        "reference": "https://esncard.org/discount/expressvpn"
+    },
+    {
+        "partner_name": "Fever",
+        "category": "Culture and Leisure",
+        "discount_description": "10 percent off at Fever Originals. Additionally, ESNcard holders can enjoy an exclusive offer on selected Eonarium light and sound shows using the promo code ESNEONARIUM10.",
+        "the_deal": "ESNcard holders enjoy: 10 percent discount on all Fever Originals through the regular ESNcard voucher. Exclusive Eonarium offer: Use promo code ESNEONARIUM10 when booking eligible Eonarium experiences. Access to unique experiences, concerts, exhibitions, food experiences, sports events, and more. A curated selection of events designed to help you explore your city and create unforgettable memories.",
+        "how_to": [
+            "Visit the Fever platform: https://feverup.com/en",
+            "Browse Fever Originals or find an eligible Eonarium experience in your city.",
+            "For Fever Originals, claim your ESNcard voucher to activate the 10 percent discount.",
+            "For Eonarium, enter the promo code ESNEONARIUM10 during checkout to redeem the offer.",
+            "Complete your booking and enjoy your experience!"
+        ],
+        "when_to_use": "The regular ESNcard discount is available year-round for eligible Fever Originals experiences. The Eonarium promo code 'ESNEONARIUM10' is valid until December 31, 2026, subject to the offer terms. Eonarium Promo Code Terms: Valid for one use per user, for up to five tickets. Cannot be combined with other active promotions.",
+        "partner_description": "Fever is the number one live-entertainment discovery platform, helping students and travelers find the best experiences in +300 of the world’s largest cities. From concerts and exhibitions to nightlife and unique pop-ups, Fever makes it easy to discover activities that turn your Erasmus experience into unforgettable memories.",
+        "reference": "https://esncard.org/discount/fever"
+    },
+    {
+        "partner_name": "FlixTrain",
+        "category": "Travel and Transport",
+        "discount_description": "15% Discount for FlixTrain",
+        "the_deal": "ESNcard holders enjoy: 15 percent discount on FlixTrain trips within Germany. Guaranteed seating assigned for free. Free Wi-Fi and access to the onboard Entertainment portal. The option to combine FlixTrain and FlixBus for flexible travel.",
+        "how_to": [
+            "Log in with your ESNcard account to get your unique voucher code (up to 12 vouchers per card).",
+            "Visit the FlixBus or FlixTrain website or app.",
+            "Select your FlixTrain connection.",
+            "Apply your voucher code before payment to receive 15 percent off.",
+            "Enjoy your ride!"
+        ],
+        "when_to_use": "The voucher is valid for travel dates between 07.01.2026 and 17.12.2026",
+        "partner_description": "FlixTrain offers fast, affordable, and comfortable train travel across Germany and Sweden. With an expanding network connecting major cities like Berlin, Munich, Cologne, Frankfurt, Stuttgart, Stockholm, and Gothenburg, FlixTrain makes it easy for students to explore Europe sustainably.",
+        "reference": "https://esncard.org/flixtrain"
     },
     {
         "partner_name": "",
