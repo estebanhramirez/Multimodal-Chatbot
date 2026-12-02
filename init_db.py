@@ -97,7 +97,6 @@ discounts = [
         "discount_description": "Discount on ferry tickets all over Europe!",
         "the_deal": "ESNcard holders enjoy: 10 percent discount on the base fare of all standard international routes available on the Ferryhopper platform. 5 percent discount on Greek domestic routes. A seamless booking experience, including indirect routing and island-hopping options. Easy access to e-tickets directly through the Ferryhopper app or website.",
         "how_to": [
-            "Go to the Ferryhopper website: https://www.ferryhopper.com/",
             "Log in with your ESNcard account.",
             "Grab your exclusive promo code clicking the 'Claim voucher button'.",
             "Search for your desired routes on the Ferryhopper app or website.",
@@ -124,18 +123,68 @@ discounts = [
         "reference": "https://esncard.org/ryanair"
     },
     {
-        "partner_name": "",
-        "category": "",
-        "discount_description": "",
-        "the_deal": "",
+        "partner_name": "Zalando",
+        "category": "Shopping",
+        "discount_description": "10 percent discount on gift cards",
+        "the_deal": "With your ESNcard, you can enjoy a 10 percent discount on gift cards to start shopping. Treat yourself to trendy and timeless styles from Zalando and its partners and find that special item to love.",
         "how_to": [
-            "",
-            "",
-            ""
+            "Click the Zalando gift card link operated by our partner Get Gifted: https://www.getgifted.com/esn",
+            "Select your country.",
+            "Choose whether the gift card is for yourself or someone else.",
+            "Enter the gift card amount, you will receive it with 10 percent off.",
+            "Select delivery via email or SMS.",
+            "Go to the Zalando website and apply the gift card code at checkout."
         ],
-        "when_to_use": "",
-        "partner_description": "",
-        "reference": ""
+        "when_to_use": "Available year-round. The 10 percent discount applies each time you purchase a new Zalando gift card. The gift cards may be redeemed on products from Zalando's extensive fashion assortment, including clothing, shoes, kidswear, sportswear, and a wide range of accessories. Please note that they cannot be redeemed on non-fashion items such as beauty and self-care products, sports equipment, jewellery, lifestyle products, electronics, or homeware. Each gift card remains valid for five years after the purchase date.",
+        "partner_description": "Zalando is Europe's leading online fashion and lifestyle platform, offering clothing, shoes, accessories, and beauty products from thousands of brands. With a wide range of styles and collections, Zalando makes it easy for students to express themselves, stay on trend, and enjoy convenient online shopping.",
+        "reference": "https://esncard.org/discount/q2-zalando-spain"
+    },
+    {
+        "partner_name": "MEININGER Hotels",
+        "category": "Accommodation",
+        "discount_description": "Enjoy 10 percent off your stay at any MEININGER hotel in Europe!",
+        "the_deal": "ESNcard holders enjoy:10 percent discount on bookings at all MEININGER hotels across Europe. Access to shared or private rooms with private bathrooms. Social spaces to meet other travellers, including lounges, bars, and game zones. Guest kitchens for cooking and socialising.",
+        "how_to": [
+            "Log in with your ESNcard account.",
+            "Grab your voucher code.",
+            "Make your booking on the MEININGER website using the promo code.",
+            "Enjoy your stay!"
+        ],
+        "when_to_use": "The promo code applies to reservations for up to 20 people on our FIX and FLEX rates, is subject to availability and can't be used in combination with another promotion. Valid for bookings made between 2026-07-01 and 2027-10-31 for stay dates from 2026-07-01 until 2027-12-31. The code is valid for all hotels with the exception of the blackout dates",
+        "partner_description": "MEININGER Hotels is your central, affordable base for exploring Europe's best cities. Stay in the heart of the action, meet other travelers and make the most of your trip. Choose a bed in a shared dorm (including female-only dorms) or book a private room for up to 6 people. Every room comes with its own bathroom.",
+        "reference": "https://esncard.org/discount/meininger-hotels"
+    },
+    {
+        "partner_name": "Runna by Strava",
+        "category": "Sports",
+        "discount_description": "Run Further. Run Stronger. With Your Personal Running Coach available to the Erasmus generation.",
+        "the_deal": "ESN members can enjoy: 1 month free of Runna's personalised running training plans. Tailored running programmes adapted to your goals, experience and schedule. Guided workouts designed to help you improve your pace, endurance and performance. Support for runners of all levels, from beginners to experienced athletes. Strength training, conditioning and mobility support to complement your running.",
+        "how_to": [
+            "Log in with your ESNcard account.",
+            "Access the Runna offer through the personal code provided by ESN under the 'Claim Voucher' button.",
+            "Create your Runna account.",
+            "Activate your 1-month free trial with the code.",
+            "Set your running goals and follow your personalised training plan.",
+            "Start training and take your running to the next level!"
+        ],
+        "when_to_use": "The offer is available to ESNcard holders with an active membership who are new to Runna. The 1-month free trial is subject to the applicable offer terms and conditions.",
+        "partner_description": "Whether you're preparing for your first 5K, aiming for a faster personal best or training for a marathon, Runna provides personalised running plans to help you train with confidence and stay motivated in your mobility experience.",
+        "reference": "https://esncard.org/discount/runna-strava"
+    },
+    {
+        "partner_name": "NordVPN",
+        "category": "Services",
+        "discount_description": "15 percent off for 2-year plans for new users",
+        "the_deal": "Users enjoy: NordVPN: 15 percent off 2-year plans for new users (campaign extended until October 21st; excludes Italy and Switzerland local campaigns). NordPass Individual: 2-year plan + 3 months extra at 53 percent off (from €1.39/$1.39/£1.09) or 1-year plan at 33 percent off (from €1.99/$1.99/£1.49). NordPass Family: 2-year plan + 3 months extra at 58 percent off (from €2.49/$2.49/£1.89) or 1-year plan at 38 percent off (from €3.69/$3.69/£2.69). Advanced privacy protection, threat blocking, public Wi-Fi security, and high-speed NordLynx protocol across up to 10 devices.",
+        "how_to": [
+            "Click to get your discount HERE: https://nordvpn.com/special/?utm_medium=affiliate&utm_term=&utm_content=&utm_source=aff49694&utm_campaign=off15",
+            "Choose a plan and download the app.",
+            "Connect with one click and let NordVPN run seamlessly in the background.",
+            "Enjoy secure and private browsing!"
+        ],
+        "when_to_use": "NordVPN Offer: Extended campaign runs until October 21st (local campaigns apply for Italy and Switzerland). NordPass Special Offer: Valid for purchases made between July 29 and September 9.",
+        "partner_description": "NordVPN is one of the world's leading cybersecurity solutions, developed by Nord Security—the same company behind Saily, NordPass, and NordLocker. By encrypting your internet traffic and hiding your IP address, NordVPN makes your online actions private and your connection secure. It is the perfect tool for browsing, streaming, shopping, or traveling abroad while protecting your personal data from hackers, advertisers, and surveillance. With NordVPN, you route your internet traffic through an encrypted tunnel to one of over 6,000 servers across 110+ countries. Enjoy fast, stable, and private access to global content on up to 10 devices simultaneously, backed by advanced threat protection and a strict no-logs policy.",
+        "reference": "https://esncard.org/discount/nordvpn"
     },
     {
         "partner_name": "",
@@ -164,19 +213,5 @@ discounts = [
         "when_to_use": "",
         "partner_description": "",
         "reference": ""
-    },
-    {
-        "partner_name": "",
-        "category": "",
-        "discount_description": "",
-        "the_deal": "",
-        "how_to": [
-            "",
-            "",
-            ""
-        ],
-        "when_to_use": "",
-        "partner_description": "",
-        "reference": ""
-    }     
+    }
 ]
