@@ -39,7 +39,7 @@ class App():
 
         self.client = None
 
-        self.llm = ChatOllama(model="qwen3-vl:4b", base_url="http://127.0.0.1:11434")
+        self.llm = ChatOllama(model="qwen3-vl:4B-Instruct", base_url="http://127.0.0.1:11434")
 
     # MCP Host — ReAct Agent Loop
     async def chat_with_agent(self, user_message: str, history: list) -> str:
