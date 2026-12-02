@@ -249,17 +249,45 @@ discounts = [
         "reference": "https://esncard.org/flixtrain"
     },
     {
-        "partner_name": "",
-        "category": "",
-        "discount_description": "",
-        "the_deal": "",
+        "partner_name": "Revolut",
+        "category": "Services",
+        "discount_description": "Revolut: your Erasmus banking companion, with free Student Benefits!",
+        "the_deal": "As an ESNcard holder, you can unlock exclusive Revolut offers: 2 months of Revolut Premium FREE: Enjoy additional travel and everyday benefits. FREE physical card delivery: Get your Revolut physical card delivered without paying a delivery fee. Revolut Student Benefits: Exclusive subscriptions, 2x RevPoints and boosted savings rates.",
         "how_to": [
-            "",
-            "",
-            ""
+            "Go to the Revolut website: https://www.revolut.com/nl-NL/esn-nl/?irclickid=RV-3DOX5zxyZU4SS63W5gXOfUkrREVS%3A21vJWk0&irgwc=1&afsrc=1&p=i0&ext=1439729&RA=&c=9626&af_c_id=1439729&af_sub_siteid=Erasmus+Student+Network+AISBL&gwlurl=https%3A%2F%2Fwww.revolut.com%2Fnl-NL%2Fesn-nl%2F%3Firclickid%3DRV-3DOX5zxyZU4SS63W5gXOfUkrREVS%3A21vJWk0&irgwc=1&afsrc=1&p=i0&ext=1439729&RA=&af_click_lookback=30d&af_media_type=%7Bif%28propertytype&idfa=%7Bappleifa%7D&advertising_id=%7Bgoogleaid%7D&af_siteid=1439729&secondary_publisher=1439729&pid=impactradius_int&click_id=RV-3DOX5zxyZU4SS63W5gXOfUkrREVS%3A21vJWk0&clickid=RV-3DOX5zxyZU4SS63W5gXOfUkrREVS%3A21vJWk0&clickid=RV-3DOX5zxyZU4SS63W5gXOfUkrREVS%3A21vJWk0&clickid=RV-3DOX5zxyZU4SS63W5gXOfUkrREVS%3A21vJWk0",
         ],
-        "when_to_use": "",
-        "partner_description": "",
-        "reference": ""
+        "when_to_use": "Benefits available until 31 December 2027. Available for university students aged 18 to 24 in Spain, Portugal, Romania and the Netherlands. In Italy, available for students aged 18 to 25 who enrol until 1 September 2027. RevPoints T&Cs apply.",
+        "partner_description": "Revolut is your travel companion digital bank built for the Erasmus generation. Stay in total control of your money, spend like a local in foreign currencies without markup, and manage your budget effortlessly with friends. Send cash instantly across borders, split bill tabs in seconds, and get your physical card delivered right to your dorm doorstep.",
+        "reference": "https://esncard.org/discount/revolut-0"
+    },
+    {
+        "partner_name": "Airalo e-SIM",
+        "category": "Services",
+        "discount_description": "Airalo: a better way to stay connected Erasmus students get 15-20% Off!",
+        "the_deal": "Special Offers for ESNcard Holders Using the discount code at checkout: ESN26 for 15% Autumn Campaign: Using the discount code at checkout: ESN20 for 20% (first sale use only)",
+        "how_to": [
+            "Go to the Airalo website: https://www.airalo.com/?adj_adgroup=ErasmusStudentNetwork(ESN)AFF&adj_t=1q5tsa0i&code=ESN26",
+            "Select your preferred plan",
+            "Activate your discount using the code and enjoy staying connected wherever you go!"
+        ],
+        "when_to_use": "This offer ends on 1st January 2026.",
+        "partner_description": "Airalo is excited to support Erasmus students with exclusive discounts on global connectivity. An eSIM, or digital SIM card, is an essential upgrade for your time studying abroad, providing instant, affordable, and reliable mobile data without the need for physical SIM cards. Stay connected with local data plans in over 200 countries and regions, allowing you to navigate new cities, share your journey, and stay in touch with home the moment you land. Plus, avoid expensive roaming charges and keep your original number active for calls and messages while you explore the world.",
+        "reference": "https://esncard.org/discount/airalo-e-sim"
+    },
+    {
+        "partner_name": "FlixBus",
+        "category": "Travel and Transport",
+        "discount_description": "ESN offers you a 10 percent discount on FlixBus, the biggest European bus company.",
+        "the_deal": "ESNcard holders enjoy: 10 percent discount on FlixBus trips across the entire network. A simple and convenient booking process via the app.",
+        "how_to": [
+            "Log in with your ESNcard account to get your unique voucher code (up to 12 vouchers per card).",
+            "Search for your destination on the FlixBus app.",
+            "Select your travel date and time.",
+            "Enter your ESNcard discount code before payment.",
+            "Get on board, relax, and enjoy your ride!"
+        ],
+        "when_to_use": "The voucher is valid for travel dates between 15.09.2026 and 15.12.2026.",
+        "partner_description": "FlixBus is Europe's leading intercity bus operator, connecting over 2,500 destinations in 39 countries. By combining innovative digital tools with traditional road transport, FlixBus offers a sustainable, safe, and affordable travel option for students exploring Europe.",
+        "reference": "https://esncard.org/discount/flixbus-1"
     }
 ]
