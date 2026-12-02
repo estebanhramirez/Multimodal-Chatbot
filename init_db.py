@@ -9,7 +9,7 @@ discounts = [
             "Register with your ESNcard to unlock discounts and freebies.",
             "Enjoy your trip and all the extras included for ESNcard holders."
         ],
-        "when_to": "Trips are available year-round. Check Yes-Trips website for upcoming events and destinations.",
+        "when_to_use": "Trips are available year-round. Check Yes-Trips website for upcoming events and destinations.",
         "partner_description": "Yes-Trips organizes trips for ESN sections and students. Yes-Trips organises trips to events and destinations everyone must see at least once in their lives such as Oktoberfest, King’s Day, Carnival or various beautiful cities.",
         "reference": "https://esncard.org/yes-trips"
     },
@@ -23,7 +23,7 @@ discounts = [
             "Your 15 percent discount will be applied automatically.",
             "Start browsing by course, subject, or topic to find the books you need."
         ],
-        "when_to": "Your ESNcard discount is available all year round, so you can access your reading whenever you need it.",
+        "when_to_use": "Your ESNcard discount is available all year round, so you can access your reading whenever you need it.",
         "partner_description": "Perlego is your digital online library with more than 600,000 academic, professional, and non-fiction eBooks. Instead of buying expensive books, you can access everything you need for your studies in one place. With your ESNcard, you get unlimited access to all your essential textbooks for less than the price of a single book. Whether it's for your courses or personal learning, Perlego helps you study smarter and more efficiently.",
         "reference": "https://esncard.org/perlego"
     },
@@ -39,7 +39,7 @@ discounts = [
             "Enter your shipping details and payment method.",
             "Apply the ESN promo code to get 10 percent off your order."
         ],
-        "when_to": "",
+        "when_to_use": "",
         "partner_description": "Eurosender is a reliable shipping service that helps students and travellers send luggage, packages, and even complete relocations across Europe and worldwide. With collaborations with multiple international courier companies, Eurosender ensures you always find the right shipping service for your needs. As an ESNcard holder, you get 10 percent off door-to-door shipping. Eurosender makes moving or sending belongings abroad simple, affordable, and stress-free, helping over 500,000 students organise their moves. With free basic insurance included and options for urgent deliveries, your items are in safe hands from start to finish.",
         "reference": "https://esncard.org/eurosender"
     },
@@ -55,7 +55,7 @@ discounts = [
             "Select your products and add them to your cart.",
             "Proceed to checkout and enjoy auto-applied discounts ranging from 3% to 20%! The ESN discount will be added on top of the student discount at checkout."
         ],
-        "when_to": "The promo link is valid at any time of the year, as long as the purchase is performed directly through the official Lenovo Educational Store of the listed countries via ESNcard.org, ensuring you always have affordable access to the ultimate academic tech setup.",
+        "when_to_use": "The promo link is valid at any time of the year, as long as the purchase is performed directly through the official Lenovo Educational Store of the listed countries via ESNcard.org, ensuring you always have affordable access to the ultimate academic tech setup.",
         "partner_description": "Lenovo is a global technology leader renowned for engineering some of the world's most reliable, high-performance devices. From the iconic, durable ThinkPad business laptops to cutting-edge tech accessories and powerful monitors. Through our exclusive partnership, ESN members across Spain, Italy, Portugal, the Netherlands, and Belgium can now unlock premium education store pricing.",
         "reference": "https://esncard.org/discount/lenovo-netherlands"
     },
@@ -70,9 +70,58 @@ discounts = [
             "Proceed to checkout; your code will be applied automatically.",
             "Store your luggage and enjoy your trip!"
         ],
-        "when_to": "Your ESNcard discount is available year-round at locations worldwide.",
+        "when_to_use": "Your ESNcard discount is available year-round at locations worldwide.",
         "partner_description": "Stasher is the world's first luggage storage network, helping students and travellers store their suitcases safely while exploring new cities. Whether you're moving abroad for Erasmus, travelling between cities on weekends, or waiting for a late check-in, Stasher ensures your luggage is secure so you can enjoy your adventures worry-free.With your ESNcard, you get 10 percent off of luggage storage. Stasher makes it easy to store your bags at trusted locations for a few hours or several days, all through a simple, stress-free online process. Travel light, explore freely, and rest assured your belongings are in safe hands.",
         "reference": "https://esncard.org/discount/stasher"
+    },
+    {
+        "partner_name": "Spotahome",
+        "category": "Accommodation",
+        "discount_description": "Spotahome offers 25 percent off the reservation fee for all Erasmus students.",
+        "the_deal": "ESNcard holders enjoy: 25 percent discount automatically applied to the reservation fee. Fully verified listings with photos, videos, and detailed property info. Personalised property alerts and support from a dedicated booking agent. The ability to search by city, price range, bedroom type, bills included, and more.",
+        "how_to": [
+            "Go to the Spotahome website for ESNcard holders: https://esn.spotahome.com/",
+            "Search for properties on the Spotahome website by city, dates, budget, and preferences.",
+            "Make a booking request, and the landlord will respond within 24 hours.",
+            "If your first choice isn't available, a dedicated agent will help find alternatives.",
+            "Enter promo code 'ESN25' at checkout",
+            "Your 25 percent discount is automatically applied to the reservation fee."
+        ],
+        "when_to_use": "",
+        "partner_description": "Spotahome is the ultimate platform for international mid-to-long term accommodation, helping students find Erasmus flats without the stress of multiple property visits. With Spotahome, all properties are checked in person, photographed, and filmed, so you can explore your future home through detailed listings and video tours. As an ESNcard holder, you get 25 percent off the reservation fee on your Spotahome booking. Spotahome saves you time, money, and stress by letting you book your accommodation entirely online, from searching to confirmation, while providing personal guidance from a dedicated booking agent.",
+        "reference": "https://esncard.org/spotahome"
+    },
+    {
+        "partner_name": "Ferryhopper International",
+        "category": "Travel and Transport",
+        "discount_description": "Discount on ferry tickets all over Europe!",
+        "the_deal": "ESNcard holders enjoy: 10 percent discount on the base fare of all standard international routes available on the Ferryhopper platform. 5 percent discount on Greek domestic routes. A seamless booking experience, including indirect routing and island-hopping options. Easy access to e-tickets directly through the Ferryhopper app or website.",
+        "how_to": [
+            "Go to the Ferryhopper website: https://www.ferryhopper.com/",
+            "Log in with your ESNcard account.",
+            "Grab your exclusive promo code clicking the 'Claim voucher button'.",
+            "Search for your desired routes on the Ferryhopper app or website.",
+            "Apply the promo code at checkout and set sail!"
+        ],
+        "when_to_use": "The promo code is valid for standard ferry ticket bookings made through the Ferryhopper website or app until 01/09/2027 and can be used for trips taking place until 31/12/2027. The discount applies to the total ticket price and can be combined with any promotional offer or other discount.",
+        "partner_description": "Discover a smarter way to travel by ferry with Ferryhopper, the leading ferry search and booking platform. Compare routes, schedules, and fares from over 160 ferry operators across Europe and beyond, all in one place. Whether you're island hopping in Greece, exploring the Italian coast, discovering Spain, sailing through Croatia, or planning your next adventure in Northern Europe, Ferryhopper makes finding and booking the perfect ferry fast, easy, and hassle-free. Choose your next destination with Ferryhopper and Always Take the Scenic Route!",
+        "reference": "https://esncard.org/discount/ferryhopper-international-0"
+    },
+    {
+        "partner_name": "Ryanair",
+        "category": "Travel and Transport",
+        "discount_description": "Ryanair supports Erasmus students by offering a 15% DISCOUNT in 4 single flights (or 2 return flights) with your ESNcard!",
+        "the_deal": "ESNcard holders enjoy: 15 percent discount on 4 single flights (or 2 return flights). Tailored in-journey offers on the Ryanair mobile app.",
+        "how_to": [
+            "Register at ESNcard.org. As this data will be used to validate your ESNcard during your flight booking process, please, remember to fill in all the blanks in your user profile - also your ESNcard number.",
+            "Go to myRyanair (https://help.ryanair.com/hc/en-gb) and sign-up (or log in if you already have an account).",
+            "Add your details in the 'Erasmus' tab of your myRyanair dashboard. Ensure they match your ESNcard user profile data (use the same names, pay attention to typos, etc.).",
+            "Wait until your ESNcard and other details are validated. This is not live validation, so that it might take a few days.",
+            "Once it is validated, use the booking widget at the bottom of the Erasmus section of your myRyanair dashboard to make your bookings at a discounted rate. Only bookings made using this widget will be considered for the discount, so make sure you do not use the normal booking engine of Ryanair or any other booking systems."
+        ],
+        "when_to_use": "The partnership applies from 5 October 2026 to 12 June 2027. Bookings for the Erasmus discount can be made between 5 October 2026 and 15 May 2027. Travel must take place between 2 November 2026 and 12 June 2027. Tickets must be booked at least 28 days in advance. The ESNcard must be valid at the time of booking and flying; otherwise, you may be asked to pay the difference. Tickets are non-refundable. UPDATE September 2026: The new Ryanair partnership agreement will apply from 5 October 2026. ESNcard holders will receive a 15 percent discount on 4 one-way flights (or 2 return flights), subject to the booking and travel conditions above.",
+        "partner_description": "Ryanair is Europe's number one airline, carrying over 150 million passengers each year on more than 2,400 daily flights, connecting over 200 destinations in 40 countries. As the official carrier of the Erasmus Student Network, Ryanair makes travelling across Europe fast, affordable, and convenient for students.",
+        "reference": "https://esncard.org/ryanair"
     },
     {
         "partner_name": "",
@@ -84,9 +133,50 @@ discounts = [
             "",
             ""
         ],
-        "when_to": "",
-        "partner_description": ""
+        "when_to_use": "",
+        "partner_description": "",
+        "reference": ""
     },
-
-     
+    {
+        "partner_name": "",
+        "category": "",
+        "discount_description": "",
+        "the_deal": "",
+        "how_to": [
+            "",
+            "",
+            ""
+        ],
+        "when_to_use": "",
+        "partner_description": "",
+        "reference": ""
+    },
+    {
+        "partner_name": "",
+        "category": "",
+        "discount_description": "",
+        "the_deal": "",
+        "how_to": [
+            "",
+            "",
+            ""
+        ],
+        "when_to_use": "",
+        "partner_description": "",
+        "reference": ""
+    },
+    {
+        "partner_name": "",
+        "category": "",
+        "discount_description": "",
+        "the_deal": "",
+        "how_to": [
+            "",
+            "",
+            ""
+        ],
+        "when_to_use": "",
+        "partner_description": "",
+        "reference": ""
+    }     
 ]
